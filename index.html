@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBA Analytics Platform</title>
+    <!-- We will add CSS styling and JavaScript libraries later -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>NBA Analytics Platform</h1>
+        <nav>
+            <!-- Navigation tabs will be controlled by JavaScript -->
+        </nav>
+    </header>
+
+    <main>
+        <!-- This is where the main content will be dynamically loaded -->
+
+        <!-- Player Dashboard Section -->
+        <section id="player-dashboard" class="active-view">
+            <h2>Player Dashboard</h2>
+            <div id="player-table-controls">
+                <!-- Toggles for different stat views will be generated here -->
+            </div>
+            <div id="player-table-container">
+                <!-- The main sortable player data table will go here -->
+                <p>Loading player data...</p>
+            </div>
+        </section>
+
+        <!-- Player Page Section (Initially Hidden) -->
+        <section id="player-page" class="hidden-view">
+            <button id="back-to-dashboard-btn">&larr; Back to Dashboard</button>
+            <div id="player-bio"></div>
+            <h3>Career Trendlines</h3>
+            <div id="player-charts-container">
+                 <!-- Line charts for player stats over seasons will be rendered here -->
+            </div>
+            <h3>Analytics Lab: 9D Player Coordinates</h3>
+            <div id="player-3d-coords-container">
+                <!-- The three 3D scatter plots will be rendered here -->
+            </div>
+             <h3>Shot Chart</h3>
+            <div id="player-shot-chart-container">
+                <!-- The interactive shot chart will be rendered here -->
+            </div>
+        </section>
+
+        <!-- Coach's Corner Section (Initially Hidden) -->
+        <section id="coach-corner" class="hidden-view">
+            <h2>Coach's Corner</h2>
+            <div id="coach-table-container">
+                 <!-- The main sortable coach data table will go here -->
+                 <p>Loading coach data...</p>
+            </div>
+        </section>
+        
+        <!-- Coach Page Section (Initially Hidden) -->
+        <section id="coach-page" class="hidden-view">
+            <button id="back-to-coaches-btn">&larr; Back to Coach List</button>
+            <h2 id="coach-page-name"></h2>
+            <h3>Player Performance: Before, During & After Tenure</h3>
+            <div id="coach-effect-container">
+                <!-- The "Coaching Effect" data will be visualized here -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Data processed from Kaggle. All analytics are for demonstrative purposes.</p>
+    </footer>
+
+    <!-- We will add JavaScript files at the end of the body later -->
+    <script src="app.js"></script>
+</body>
+</html>
